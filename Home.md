@@ -1,5 +1,3 @@
-# About SystemDashboard
-
 SystemDashboard is a lightweight python application running on cherrypy to provide a rich, detailed, useful system monitor running over the web. It is intended to work on all platforms where python is ported, with various features being platform specific. 
 
 ## Getting started
