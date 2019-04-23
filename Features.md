@@ -2,6 +2,8 @@ SystemDashboard intends to provide a comprehensive go-to web application which i
 
 It should be an easy choice to use SystemDashboard regardless of platform due to the multi-platform** support and the zeroconf** integration.
 
+** in development
+
 ## Current features
 
 - Monitor CPU, Memory and Load average live (1s, 10s, 10s update frequencies)
@@ -15,7 +17,7 @@ It should be an easy choice to use SystemDashboard regardless of platform due to
 
 (We will need to add some screenshots here)
 
-** in development
+## In development
 
 - Reboot the server
 - Authentication via PAM
